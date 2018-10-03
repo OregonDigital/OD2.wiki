@@ -1,4 +1,4 @@
-# Find information about who is working about Oregon Digital.
+# Find information about who is working on Oregon Digital.
 [Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)
 ## Who's working on Oregon Digital?
 ### Oregon State University

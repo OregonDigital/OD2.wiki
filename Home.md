@@ -34,6 +34,9 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 ### Where can I find project documentation?
 [All documentation is kept in the Oregon Digital Google Drive folder. This folder is only accessible to team members. If you cannot find what you are looking for then ask Kate Thornhill.](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing)
 
+### Where can I find project reports?
+[Project reports are found in Google Drive (team access only)](https://drive.google.com/drive/folders/16sZCdEbMeNvHv1nDzEu0mDpDQCoXKXVG?usp=sharing)
+
 ### Do we have a centralized calendar for meetings and visualizing work cycles?
 [Yes, check out the Oregon Digital Google Calendar for this information.](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 

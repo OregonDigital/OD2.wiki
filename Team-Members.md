@@ -24,4 +24,5 @@
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
+* Ray Henry, Library Applications Programming Supervisor
 * Sarah Seymore, Digital Collections Metadata Librarian

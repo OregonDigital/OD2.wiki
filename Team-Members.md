@@ -1,6 +1,6 @@
 # Find information about who is working on Oregon Digital.
 [Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)
-## Who's working on Oregon Digital?
+gi
 ### Oregon State University
 * Brandon Straley, Analyst Programmer
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
@@ -26,3 +26,42 @@
 * Linda Sato, Analyst Programmer
 * Ray Henry, Library Applications Programming Supervisor
 * Sarah Seymore, Digital Collections Metadata Librarian
+
+## Oregon Digital Sub-Teams
+### Migration Tooling, #od2-migration
+- Lead: Josh Gum
+   - Ryan Wick
+   - Linda Sato
+   - Jeremy Echols
+
+### Metadata, #od2-metadata
+- Lead: Julia Simic
+   - Sarah Seymore
+   - Sara Imholt
+   - Gregorio Luis Ramirez
+   - Erin Clark
+   - Ryan Wick
+
+### Infrastruture, #od2-infrastructure
+- Lead: Ryan Ordway
+   - Duncan Barth
+   - Jeremy Echols
+   - Josh Gum
+
+### Features, #oregon-digital-ui
+- Lead: Steve Van Tuyl
+   - Brandon Straley
+   - Chris Peterson
+   - Dave McCallum
+   - Gregorio Luis Ramirez
+   - Julia Simic
+   - Corey Gillen
+
+### Project Managers and Prodcut Owners, #oregon-digital-pmop
+- Lead: Kate Thornhill
+   - Margaret Mellinger
+   - Franny Gaede
+   - Al Cornish
+   - Ray Henry
+   - Steve Van Tuyl
+   - Julia Simic 

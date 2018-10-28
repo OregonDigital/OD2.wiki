@@ -57,7 +57,7 @@ gi
    - Julia Simic
    - Corey Gillen
 
-### Project Managers and Prodcut Owners, #oregon-digital-pmop
+### Project Managers and Product Owners, #oregon-digital-pmop
 - Lead: Kate Thornhill
    - Margaret Mellinger
    - Franny Gaede

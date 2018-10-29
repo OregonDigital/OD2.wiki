@@ -37,7 +37,7 @@
 ### Metadata, #od2-metadata
 - Lead: Julia Simic
    - Sarah Seymore
-   - Sara Imholt
+   - Sarah Imholt
    - Gregorio Luis Ramirez
    - Erin Clark
    - Ryan Wick

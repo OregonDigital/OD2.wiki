@@ -51,7 +51,7 @@
 ### Features, #oregon-digital-ui
 - Lead: Steve Van Tuyl
    - Brandon Straley
-   - Chris Peterson
+   - Chris Petersen
    - Dave McCallum
    - Gregorio Luis Ramirez
    - Julia Simic

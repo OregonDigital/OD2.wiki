@@ -42,7 +42,7 @@
    - Erin Clark
    - Ryan Wick
 
-### Infrastruture, #od2-infrastructure
+### Infrastructure, #od2-infrastructure
 - Lead: Ryan Ordway
    - Duncan Barth
    - Jeremy Echols

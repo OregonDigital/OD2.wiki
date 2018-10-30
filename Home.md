@@ -28,7 +28,7 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 * Josh Gum - Migration Tooling, #od2-migration
 * Julia Simic - Metadata, #od2-metadata
 * Ryan Ordway - Infrastructure, #od2-infrastructure
-* Steve Van Tuyl - Features, #oregon-digital-ui
+* Steve Van Tuyl - Features, #oregon-digital-features
 * Kate Thornhill - Project Managers and Product Owners, #oregon-digital-pmop
 
 ### Where can I find project documentation?

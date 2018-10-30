@@ -48,7 +48,7 @@
    - Jeremy Echols
    - Josh Gum
 
-### Features, #oregon-digital-ui
+### Features, #oregon-digital-features
 - Lead: Steve Van Tuyl
    - Brandon Straley
    - Chris Petersen

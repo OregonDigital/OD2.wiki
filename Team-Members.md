@@ -48,7 +48,7 @@
    - Jeremy Echols
    - Josh Gum
 
-### Features, #oregon-digital-features
+### Features, #od2-features
 - Lead: Steve Van Tuyl
    - Brandon Straley
    - Chris Petersen
@@ -57,7 +57,7 @@
    - Julia Simic
    - Corey Gillen
 
-### Project Managers and Product Owners, #oregon-digital-pmop
+### Project Managers and Product Owners, #od2-pmop
 - Lead: Kate Thornhill
    - Margaret Mellinger
    - Franny Gaede

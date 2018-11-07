@@ -28,8 +28,8 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 * Josh Gum - Migration Tooling, #od2-migration
 * Julia Simic - Metadata, #od2-metadata
 * Ryan Ordway - Infrastructure, #od2-infrastructure
-* Steve Van Tuyl - Features, #oregon-digital-features
-* Kate Thornhill - Project Managers and Product Owners, #oregon-digital-pmop
+* Steve Van Tuyl - Features, #od2-features
+* Kate Thornhill - Project Managers and Product Owners, #od2-pmop
 
 ### Where can I find project documentation?
 [All documentation is kept in the Oregon Digital Google Drive folder. This folder is only accessible to team members. If you cannot find what you are looking for then ask Kate Thornhill.](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing)

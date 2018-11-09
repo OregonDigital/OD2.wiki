@@ -1,6 +1,6 @@
-# Find information about who is working on Oregon Digital.
-[Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)
+# Find information about who is working on Oregon Digital
 
+## Who is involved?
 ### Oregon State University
 * Brandon Straley, Analyst Programmer
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
@@ -27,7 +27,7 @@
 * Ray Henry, Library Applications Programming Supervisor
 * Sarah Seymore, Digital Collections Metadata Librarian
 
-## Oregon Digital Sub-Teams
+## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
 - Lead: Josh Gum
    - Ryan Wick
@@ -65,3 +65,8 @@
    - Ray Henry
    - Steve Van Tuyl
    - Julia Simic 
+
+## Important Resources
+### [OD Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)
+### [OD Team Folders](https://drive.google.com/drive/folders/1J72zHvbeXelAVw53b7HtKa7Xr7E1kAWc?usp=sharing) - (team access only)
+- Includes all OD team documents and reporting information

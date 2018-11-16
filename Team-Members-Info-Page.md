@@ -56,6 +56,7 @@
    - Gregorio Luis Ramirez
    - Julia Simic
    - Corey Gillen
+   - Hui Zhang
 
 ### Project Managers and Product Owners, #od2-pmop
 - Lead: Kate Thornhill

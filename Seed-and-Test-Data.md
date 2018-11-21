@@ -11,7 +11,7 @@ Seed dataset in order to facilitate design, migration, and testing. The goal was
 * [Fairbanks Fine Art Prints Collection (20)](https://oregondigital.org/sets/fairbanks?per_page=20&q=&search_field=all_fields) - Metadata: Artist, Physical Extent, some Donor
 * [Finley video files (10)](https://oregondigital.org/sets/osu-scarc?_=1542817517671&f%5Bdesc_metadata__workType_label_sim%5D%5B%5D=motion+pictures+%28visual+works%29%24http%3A%2F%2Fvocab.getty.edu%2Faat%2F300136900) - videos, Metadata: common names
 * [Gerald W. Williams Collection (50)](https://oregondigital.org/sets/gwilliams?per_page=50&q=&search_field=all_fields) - popular photo collection, Metadata: Contributor
-* [Gifford Glass Plates (20)[https://oregondigital.org/sets/gifford?f%5Bdesc_metadata__workType_label_sim%5D%5B%5D=glass+plate+negatives%24http%3A%2F%2Fvocab.getty.edu%2Faat%2F300393160&per_page=20) - some larger than typical files
+* [Gifford Glass Plates (20)](https://oregondigital.org/sets/gifford?f%5Bdesc_metadata__workType_label_sim%5D%5B%5D=glass+plate+negatives%24http%3A%2F%2Fvocab.getty.edu%2Faat%2F300393160&per_page=20) - some larger than typical files
 * [Harriet's Photographic Collection](https://oregondigital.org/sets/osu-historical-images?f%5Bdesc_metadata__localCollectionName_label_sim%5D%5B%5D=Harriet%27s+Photograph+Collection%2C+1868-1996+%28P+HC%29%24http%3A%2F%2Fopaquenamespace.org%2Fns%2FlocalCollectionName%2Fp_hc&per_page=100&q=&search_field=all_fields) - large photograph collection
 
 

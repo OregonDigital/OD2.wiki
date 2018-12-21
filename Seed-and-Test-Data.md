@@ -1,5 +1,9 @@
 Seed dataset in order to facilitate design, migration, and testing. The goal was to identify a broad and representative group of about 1000 items across many collections and types. Links go to results sets in Oregon Digital.
 
+Download Bags from Box: https://oregonstate.box.com/s/jw4767z4w1sntsch35r0wjvnah2ptldy
+
+(can't Download all at once, Box has a 15GB download limit. can select more than 1 at a time though)
+
 ## OSU Collections
 * [SCARC Audio files (20)](https://oregondigital.org/sets/osu-scarc?f%5Bdesc_metadata__type_label_sim%5D%5B%5D=Sound%24http%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FSound&per_page=20) - sound recordings, some oral history compound items with audio, Metadata: Interviewee, Interviewer
 * [Century Farm and Ranch applications (20)](https://oregondigital.org/sets/ocfrp?f%5Bdesc_metadata__type_label_sim%5D%5B%5D=Text%24http%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FText&per_page=20&q=&search_field=all_fields) - PDFs with some pages having very different dimensions ([Example](https://oregondigital.org/sets/ocfrp/oregondigital:df71cw526#page/24/mode/thumb)), Metadata: Owner, Former Owner, Award, Provenance, Legal Name, Award Date

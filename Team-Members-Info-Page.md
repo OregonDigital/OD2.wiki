@@ -3,8 +3,8 @@
 ## Who is involved?
 ### Oregon State University
 * Brandon Straley, Analyst Programmer
+* Cara Key, Metadata Librarian
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
-* Erin Clark, Library Technician
 * Gregorio Luis Ramirez, Analyst Programmer
 * Hui Zhang, Digital Applications Librarian
 * Josh Gum, Analyst Programmer
@@ -36,10 +36,10 @@
 
 ### Metadata, #od2-metadata
 - Lead: Julia Simic
+   - Cara Key
    - Sarah Seymore
    - Sarah Imholt
    - Gregorio Luis Ramirez
-   - Erin Clark
    - Ryan Wick
 
 ### Infrastructure, #od2-infrastructure

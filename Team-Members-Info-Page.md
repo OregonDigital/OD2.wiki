@@ -31,7 +31,6 @@
 - Lead: Josh Gum
    - Ryan Wick
    - Linda Sato
-   - Jeremy Echols
 
 ### Metadata, #od2-metadata
 - Lead: Julia Simic
@@ -55,6 +54,7 @@
    - Gregorio Luis Ramirez
    - Julia Simic
    - Corey Gillen
+   - Jeremy Echols
 
 ### Project Managers and Product Owners, #od2-pmop
 - Lead: Kate Thornhill

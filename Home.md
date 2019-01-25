@@ -3,7 +3,7 @@ The purpose of this wiki is to centralize Oregon Digital Development and Digital
 Assets Migration Project. The major purpose of this project is to modernize Oregon Digital’s repository technology to align with the maturation of the Samvera community and convergence around a single solution bundle, Hyrax, and make Oregon Digital workflows more efficient.
 
 ### What will you find on this wiki?
-* [Team member list and contact info](https://github.com/OregonDigital/OD2/wiki/Team-Members)
+* [Team member list and contact info](https://github.com/OregonDigital/OD2/wiki/Team-Members-Info-Page)
 * Important team meeting dates and times
 * Link outs to [Google Drive](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing), [Slack](https://osulets.slack.com), and other project communication tools
 * [Work cycle calendar](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles) and [work cycle/sprint planning document](https://drive.google.com/drive/folders/1tjr260QtCETnM29lA3--S7bTBavyhTGT?usp=sharing)

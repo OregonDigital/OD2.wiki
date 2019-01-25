@@ -31,6 +31,7 @@
 - Lead: Josh Gum
    - Ryan Wick
    - Linda Sato
+   - Gregorio Luis Ramirez
 
 ### Metadata, #od2-metadata
 - Lead: Julia Simic

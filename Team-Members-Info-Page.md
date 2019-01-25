@@ -6,7 +6,6 @@
 * Cara Key, Metadata Librarian
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Gregorio Luis Ramirez, Analyst Programmer
-* Hui Zhang, Digital Applications Librarian
 * Josh Gum, Analyst Programmer
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
@@ -56,7 +55,6 @@
    - Gregorio Luis Ramirez
    - Julia Simic
    - Corey Gillen
-   - Hui Zhang
 
 ### Project Managers and Product Owners, #od2-pmop
 - Lead: Kate Thornhill

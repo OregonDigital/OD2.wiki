@@ -2,7 +2,7 @@
  
 ## Project Management and Owner Pals (PMOP)
  
-PMOP is the managing body of the Oregon Digital 2 project, and is made up of Oregon Digital Product Owners and Prokect Managers (aka Oregon Digital Council). This group is responsible for ensuring that critical business decisions are made in a timely and proactive way.
+PMOP is the managing body of the Oregon Digital 2 project, and is made up of Oregon Digital Product Owners and Project Managers (aka Oregon Digital Council). This group is responsible for ensuring that critical business decisions are made in a timely and proactive way.
 
 ### PMOP Members
 Steve Van Tuyl, OSU - OD Product Owner and Project Manager, Hyrax Product Owner  

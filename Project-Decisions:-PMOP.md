@@ -20,3 +20,4 @@ Al Cornish, UO  - Director of Library Technology Services
 * November 9, 2018: Use JP2s for image serving, over pyramidal TIFFs; use RAIS over another IIIF server; use Amazon S3 over EFF or EBS storage for serving images; pregenerate thumbnail images over generating them dynamically
 * December 21, 2018: Use AWS S3-IA (Intermittent Access) for original file storage and content storage/image serving
 * January 7, 2019: Process developed and approved for project funding requests
+* March 18, 2019: Purchase ordig.it domain for efficient internal services support

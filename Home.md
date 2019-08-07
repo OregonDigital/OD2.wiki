@@ -42,3 +42,5 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 
 ### Is there a public page that communicates what we're working on?
 [Yes, you can find it here: https://oregondigital.github.io/odupgradenews/](https://oregondigital.github.io/odupgradenews/)
+
+### NOTE: DUE TO BEING ON RUBY VERSION 2.5.5 WE HAVE DISABLED CLAMAV BECAUSE IT IS NOT COMPATIBLE WITH THIS VERSION OF RUBY.

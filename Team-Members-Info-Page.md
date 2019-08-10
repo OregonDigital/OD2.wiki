@@ -2,21 +2,20 @@
 
 ## Who is involved?
 ### Oregon State University
+* Beth Shields, Technology Unit Manager
 * Brandon Straley, Analyst Programmer
 * Cara Key, Metadata Librarian
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
+* Christa Wright, Operating Systems/Network Analyst
 * Gregorio Luis Ramirez, Analyst Programmer
-* Josh Gum, Analyst Programmer
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
 * Ryan Wick, Analyst Programmer
 * Sarah Imholt, Library Technician
-* Steve Van Tuyl, Data & Digital Repository Librarian
 
 ### University of Oregon
 * Al Cornish, Director of Library Technology Services
 * Corey Gillen, Analyst Programmer
-* Dave McCallum, Interactive Technology Consultant
 * Duncan Barth, Assistant Director, Library Systems
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
@@ -26,17 +25,21 @@
 * Ray Henry, Library Applications Programming Supervisor
 * Sarah Seymore, Digital Collections Metadata Librarian
 
+### Past Team Members
+* Steve Van Tuyl, Data & Digital Repository Librarian
+* Josh Gum, Analyst Programmer
+* Dave McCallum, Interactive Technology Consultant
+
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
-- Lead: Josh Gum
+- Lead: Gregorio Luis Ramirez
    - Ryan Wick
    - Linda Sato
-   - Gregorio Luis Ramirez
 
 ### Metadata, #od2-metadata
-- Lead: Julia Simic
+- Lead: Sarah Seymore
    - Cara Key
-   - Sarah Seymore
+   - Julia Simic
    - Sarah Imholt
    - Gregorio Luis Ramirez
    - Ryan Wick
@@ -45,13 +48,11 @@
 - Lead: Ryan Ordway
    - Duncan Barth
    - Jeremy Echols
-   - Josh Gum
+   - Christa Wright
 
 ### Features, #od2-features
-- Lead: Steve Van Tuyl
-   - Brandon Straley
+- Lead: Brandon Straley
    - Chris Petersen
-   - Dave McCallum
    - Gregorio Luis Ramirez
    - Julia Simic
    - Corey Gillen
@@ -63,7 +64,6 @@
    - Franny Gaede
    - Al Cornish
    - Ray Henry
-   - Steve Van Tuyl
    - Julia Simic 
 
 ## Important Resources

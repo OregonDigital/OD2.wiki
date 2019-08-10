@@ -25,10 +25,10 @@ If you are not sure about meeting cancellations then check-in on [Slack #oregon-
 
 ### When do Oregon Digital sub-team meetings happen?
 Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles) or reach out to team leads on Slack.
-* Josh Gum - Migration Tooling, #od2-migration
-* Julia Simic - Metadata, #od2-metadata
+* Greg Luis Ramirez - Migration Tooling, #od2-migration
+* Sarah Seymore - Metadata, #od2-metadata
 * Ryan Ordway - Infrastructure, #od2-infrastructure
-* Steve Van Tuyl - Features, #od2-features
+* Brandon Straley - Features, #od2-features
 * Kate Thornhill - Project Managers and Product Owners, #od2-pmop
 
 ### Where can I find project documentation?
@@ -41,6 +41,6 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 [Yes, check out the Oregon Digital Google Calendar for this information.](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
 ### Is there a public page that communicates what we're working on?
-[Yes, you can find it here: https://oregondigital.github.io/odupgradenews/](https://oregondigital.github.io/odupgradenews/)
+New public project page coming soon.
 
 ### NOTE: DUE TO BEING ON RUBY VERSION 2.5.5 WE HAVE DISABLED CLAMAV BECAUSE IT IS NOT COMPATIBLE WITH THIS VERSION OF RUBY.

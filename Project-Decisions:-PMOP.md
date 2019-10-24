@@ -5,8 +5,8 @@
 PMOP is the managing body of the Oregon Digital 2 project, and is made up of Oregon Digital Product Owners and Project Managers (aka Oregon Digital Council). This group is responsible for ensuring that critical business decisions are made in a timely and proactive way.
 
 ### PMOP Members
-Steve Van Tuyl, OSU - OD Product Owner and Project Manager, Hyrax Product Owner  
-Julia Simic, UO - OD Product owner   
+Julia Simic, UO - OD Product owner 
+Beth Shields, OSU - OD Project Manager  
 Ray Henry, UO - OD Project Manager  
 Kate Thornhill, UO - OD Project Manager, Documentation and Reporting  
 Franny Gaede, UO - Head, Digital Scholarship Services  
@@ -21,3 +21,4 @@ Al Cornish, UO  - Director of Library Technology Services
 * December 21, 2018: Use AWS S3-IA (Intermittent Access) for original file storage and content storage/image serving
 * January 7, 2019: Process developed and approved for project funding requests
 * March 18, 2019: Purchase ordig.it domain for efficient internal services support
+* September 6, 2019: Return to on-prem approach for storage (rescind 12/21/18 decision)

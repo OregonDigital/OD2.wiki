@@ -5,7 +5,7 @@
 PMOP is the managing body of the Oregon Digital 2 project, and is made up of Oregon Digital Product Owners and Project Managers (aka Oregon Digital Council). This group is responsible for ensuring that critical business decisions are made in a timely and proactive way.
 
 ### PMOP Members
-Julia Simic, UO - OD Product owner 
+Julia Simic, UO - OD Product owner   
 Beth Shields, OSU - OD Project Manager  
 Ray Henry, UO - OD Project Manager  
 Kate Thornhill, UO - OD Project Manager, Documentation and Reporting  

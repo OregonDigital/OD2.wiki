@@ -8,7 +8,6 @@ PMOP is the managing body of the Oregon Digital 2 project, and is made up of Ore
 Julia Simic, UO - OD Product owner   
 Beth Shields, OSU - OD Project Manager  
 Ray Henry, UO - OD Project Manager  
-Kate Thornhill, UO - OD Project Manager, Documentation and Reporting  
 Franny Gaede, UO - Head, Digital Scholarship Services  
 Margaret Mellinger, OSU - Emerging Technologies and Services   
 Al Cornish, UO  - Director of Library Technology Services  

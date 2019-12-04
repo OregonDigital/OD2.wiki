@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 
 Oregon Digital 2 is an application that is build using MOSTLY Ruby on Rails. We try to stick to the Ruby on Rails guidelines for development practices found here. https://github.com/rubocop-hq/rails-style-guide
 
@@ -8,7 +8,7 @@ Rubocop is a gem in which helps enforce a style to maintain consistency between 
 
 In this document, we will try to lay out the "typical style" that is used throughout the project. Ill try to provide code snippets where necessary and keep it as brief as possible.
 
-### Style
+# Style
 
 ## Spacing
 2 spaces. Not 4. Not 8. Keep it to 2.
@@ -131,7 +131,7 @@ Microservices, local objects in `/lib/oregon_digital` MVC tests. Stuff should be
 
 ### THIS MARKS THE END OF THE CODE STANDARDS
 
-### Development Standards
+# Development Standards
 
 Our development standards are relatively basic
 1. Atomic commits

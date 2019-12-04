@@ -11,7 +11,6 @@
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
 * Ryan Wick, Analyst Programmer
-* Sarah Imholt, Library Technician
 
 ### University of Oregon
 * Al Cornish, Director of Library Technology Services
@@ -29,6 +28,7 @@
 * Steve Van Tuyl, Data & Digital Repository Librarian
 * Josh Gum, Analyst Programmer
 * Dave McCallum, Interactive Technology Consultant
+* Sarah Imholt, Library Technician
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration

@@ -117,6 +117,23 @@ not
 ## Include magic comment at top of file
 `# frozen_string_literal: true`
 
+## Empty Line at the end of file
+Always keep an extra empty line at the end of a file
+
+## Indending for private and protected methods
+Dont indent inside of private and protected method sections
+```
+private
+
+def my_private_method
+```
+not
+```
+private
+  
+  def my_private_method
+```
+
 ## Spaces inside curly braces
 `{ hello: 'hello' }`
 

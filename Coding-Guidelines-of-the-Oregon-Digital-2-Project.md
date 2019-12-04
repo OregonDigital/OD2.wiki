@@ -117,6 +117,13 @@ not
 ## Include magic comment at top of file
 `# frozen_string_literal: true`
 
+## Comment before class definition
+```
+# This class is meant to do this thing
+class MyClass
+end
+```
+
 ## Empty Line at the end of file
 Always keep an extra empty line at the end of a file
 

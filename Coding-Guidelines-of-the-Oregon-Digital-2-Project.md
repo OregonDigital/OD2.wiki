@@ -175,8 +175,6 @@ Our development standards are relatively basic
 1. Atomic commits
   - Keep your commits concise
   - Squash your own commits using interactive rebase
-  - Descriptive titles for PRs
-  - PRs should be atomic (should not solve 100 problems in one PR)
 
 2. Tickets
   - Make sure a ticket exists when working on a problem.
@@ -186,6 +184,8 @@ Our development standards are relatively basic
 3. PRs 
   - PRs should address their ticket using `References` or `Fixes` and the ticket number
   - PRs should contain QA instructions
+  - PRs should be atomic. Fix 1 issue.
+  - Descriptive titles for PRs
   - [WIP] in the title of a work in progress PR or use a draft
   - PRs dont belong in the project board
   - Screenshot when possible to show fix. also use licecap for gif creation to show feature.

@@ -164,6 +164,9 @@ https://thoughtbot.com/blog/back-to-basics-solid
 ## Test when possible
 Microservices, local objects in `/lib/oregon_digital` MVC tests. Stuff should be tested. We dont shoot for a specific percentage, but we hover around 90%
 
+## Comment when overriding a file
+To keep track of overrides we add `# OVERRIDE of http://github.com/path/to/override/file.rb` above where the override happens. This helps keep track of overrides we have to make.
+
 ### THIS MARKS THE END OF THE CODE STANDARDS
 
 # Development Standards
@@ -192,4 +195,13 @@ Our development standards are relatively basic
   - docker-compose up server
   - docker exec -it od2_server_1 bash
   - docker system prune
+
+# OVERRIDES
+One issue that we have when working with an open source project that is... close to what we want, but not exact, is we have to override many files. It was outlined in the style guide about certain file overrides. With that being said, sometimes overriding a file cant happen. What do we do in this case? We have one of two options
+
+1. We create a class of our own under /lib/oregon_digital/ that inherits from that other class you are trying to update. Then in that class you can override the method that needs to be changed. This is a much more safe and useful approach, especially for testing. Plus, if the class changes, we still have our code there, which should continue working. 
+
+2. We override the class directly "like maybe a behavior that is a module" and update it on our side. Modules can be hard to extend and can cause some pain points. 
+
+2. We open up the class in an initializer under config/initializers/hacks using #class_eval and append or update their class there. This is quite dangerous and only should happen as a last ditch effort. 
 

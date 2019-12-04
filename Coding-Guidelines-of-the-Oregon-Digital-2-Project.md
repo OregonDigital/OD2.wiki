@@ -108,11 +108,22 @@ not
   "mystring" + somevariable
 ```
 
+## Single Quotes for string, double quotes for string interpolation
+` "Hello#{goodbye}" and 'hello' `
+
 ## Use %w %i %r etc for definitions
   http://ruby.zigzo.com/2014/08/21/rubys-notation/
 
 ## Include magic comment at top of file
 `# frozen_string_literal: true`
+
+## Spaces inside curly braces
+`{ hello: 'hello' }`
+
+## Ruby 1.9 syntax for hashes
+`{ hello: 'hello' }`
+not
+`{ :hello => 'hello' }`
 
 ## Keep blocks as short as possible
 Keep them short. Rubocop will yell at you

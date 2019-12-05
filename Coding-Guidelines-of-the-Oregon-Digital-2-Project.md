@@ -12,7 +12,7 @@ In this document, we will try to lay out the "typical style" that is used throug
 
 ## Spacing
 2 spaces. Not 4. Not 8. Keep it to 2.
-```
+```ruby
   def my_method
     some_code_stuff
   end
@@ -23,7 +23,7 @@ Keep as much code as possible in the models. Controllers should be short and con
 
 ## Use "Behavior Modules"
 Code can be removed from the model and added as a behavior to the model to keep models organized.
-```
+```ruby
 class MyModel
   include OregonDigital::MyCoolBehavor
 end
@@ -34,14 +34,14 @@ Mutations, checks, parsing, etc. can be done in microservices found in app/servi
 
 ## If statements should be short
 If statements should be no longer than one elsif
-```
+```ruby
 if blah
 elsif blahblah
 else
 end
 ```
 If it is longer than this, use a switch case
-```
+```ruby
 case blah
 when blah
 when ...
@@ -57,28 +57,27 @@ This makes them immutable and ensures their value
 Helpers are more like a way to sweep code under a rug. Use a service in a view instead of a view helper for more explicit and easy to follow code.
 
 ## Module and Class definitions are capital camel case
-```
+```ruby
 class MyClass
 end
-```
-```
+
 module MyModule
 end
 ```
 
 ## methods are snake case
-```
+```ruby
 def my_method
 end
 ```
 
 ## Methods should have no more than 3 parameters
 If a method needs more than 3, use an options hash or split up functionality more
-```
+```ruby
 def my_method(a, b, c)
 end
 
-Or 
+# Or
 
 def my_method(a, opts)
 end
@@ -88,7 +87,7 @@ end
 Methods should be as short as possible. Single Responsibility Principle
 
 ## If a method has an explicit return, add empty line after
-```
+```ruby
 def my_method
   return true if blah?
 
@@ -100,11 +99,11 @@ end
 Question methods imply truthy value
 
 ## Use String interpolation
-```
+```ruby
   "mystring#{somevariable}"
 ```
 not
-```
+```ruby
   "mystring" + somevariable
 ```
 
@@ -118,7 +117,7 @@ not
 `# frozen_string_literal: true`
 
 ## Comment before class definition
-```
+```ruby
 # This class is meant to do this thing
 class MyClass
 end
@@ -129,13 +128,13 @@ Always keep an extra empty line at the end of a file
 
 ## Indending for private and protected methods
 Dont indent inside of private and protected method sections
-```
+```ruby
 private
 
 def my_private_method
 ```
 not
-```
+```ruby
 private
   
   def my_private_method

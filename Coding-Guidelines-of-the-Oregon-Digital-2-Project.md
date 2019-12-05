@@ -148,7 +148,7 @@ index 0000000..1910281
 \ No newline at end of file
 ```
 
-## Indending for private and protected methods
+## Indenting for private and protected methods
 Dont indent inside of private and protected method sections
 ```ruby
 private

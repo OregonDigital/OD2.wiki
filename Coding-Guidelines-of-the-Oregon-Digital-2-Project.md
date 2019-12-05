@@ -30,7 +30,7 @@ end
 ```
 
 ## Utilize app services where necessary
-Mutations, checks, parsing, etc. can be done in microservices found in app/services. Mostly for encapsulation, testing, and DRY code. 
+Mutations, checks, parsing, etc. can be done in small app services found in app/services. Mostly for encapsulation, testing, and DRY code. 
 
 ## If statements should be short
 If statements should be no longer than one elsif

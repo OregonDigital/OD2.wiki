@@ -180,11 +180,12 @@ not
 Keep them short. Rubocop will yell at you
 
 ## SOLID 
-S single responsibility principle
-O Open/Close Principle
-L Liskov Substitution Principle
-I Interface Segregation Principle
-D Dependency Inversion Principle
+
+- S single responsibility principle
+- O Open/Close Principle
+- L Liskov Substitution Principle
+- I Interface Segregation Principle
+- D Dependency Inversion Principle
 
 https://thoughtbot.com/blog/back-to-basics-solid
 

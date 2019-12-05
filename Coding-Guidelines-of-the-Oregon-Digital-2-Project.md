@@ -161,7 +161,7 @@ D Dependency Inversion Principle
 https://thoughtbot.com/blog/back-to-basics-solid
 
 ## Test when possible
-Microservices, local objects in `/lib/oregon_digital` MVC tests. Stuff should be tested. We dont shoot for a specific percentage, but we hover around 90%
+App services, local objects in `/lib/oregon_digital` MVC tests. Stuff should be tested. We dont shoot for a specific percentage, but we hover around 90%
 
 ## Comment when overriding a file
 To keep track of overrides we add `# OVERRIDE of http://github.com/path/to/override/file.rb` above where the override happens. This helps keep track of overrides we have to make.

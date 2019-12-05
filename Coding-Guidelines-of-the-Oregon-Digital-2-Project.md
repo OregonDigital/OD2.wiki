@@ -128,7 +128,25 @@ end
 ```
 
 ## Empty Line at the end of file
-Always keep an extra empty line at the end of a file
+
+Always keep an extra empty line at the end of a file.  Vim does this
+automatically by default, so if you use vim you do not need to add an *extra*
+empty line.
+
+So how do you tell?  Try this one weird trick doctors don't want you to know!
+Before you commit, do a quick `git diff` or `git diff --cached`.  Git will
+alert you if there's no newline at the end of a file:
+
+```patch
+diff --git a/foo b/foo
+new file mode 100644
+index 0000000..1910281
+--- /dev/null
++++ b/foo
+@@ -0,0 +1 @@
++foo
+\ No newline at end of file
+```
 
 ## Indending for private and protected methods
 Dont indent inside of private and protected method sections

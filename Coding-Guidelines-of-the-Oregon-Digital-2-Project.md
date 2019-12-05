@@ -29,7 +29,7 @@ class MyModel
 end
 ```
 
-## Utilize microservices where necessary
+## Utilize app services where necessary
 Mutations, checks, parsing, etc. can be done in microservices found in app/services. Mostly for encapsulation, testing, and DRY code. 
 
 ## If statements should be short

@@ -108,13 +108,17 @@ not
 ```
 
 ## Single Quotes for string, double quotes for string interpolation
-` "Hello#{goodbye}" and 'hello' `
+```ruby
+"Hello#{goodbye}" and 'hello'
+```
 
 ## Use %w %i %r etc for definitions
   http://ruby.zigzo.com/2014/08/21/rubys-notation/
 
 ## Include magic comment at top of file
-`# frozen_string_literal: true`
+```ruby
+# frozen_string_literal: true
+```
 
 ## Comment before class definition
 ```ruby
@@ -141,12 +145,18 @@ private
 ```
 
 ## Spaces inside curly braces
-`{ hello: 'hello' }`
+```ruby
+{ hello: 'hello' }
+```
 
 ## Ruby 1.9 syntax for hashes
-`{ hello: 'hello' }`
+```ruby
+{ hello: 'hello' }
+```
 not
-`{ :hello => 'hello' }`
+```ruby
+{ :hello => 'hello' }
+```
 
 ## Keep blocks as short as possible
 Keep them short. Rubocop will yell at you

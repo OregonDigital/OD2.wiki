@@ -193,7 +193,7 @@ https://thoughtbot.com/blog/back-to-basics-solid
 App services, local objects in `/lib/oregon_digital` MVC tests. Stuff should be tested. We dont shoot for a specific percentage, but we hover around 90%
 
 ## Comment when overriding a file
-To keep track of overrides we add `# OVERRIDE of http://github.com/path/to/override/file.rb` above where the override happens. This helps keep track of overrides we have to make.
+To keep track of overrides we add `# OVERRIDE of http://github.com/path/to/override/file.rb` above where the override happens. This helps keep track of overrides we have to make. It is also recommended to include a brief description of the override like what is changing and why in addition to the OVERRIDE tag and the path to the base file.
 
 ### THIS MARKS THE END OF THE CODE STANDARDS
 

@@ -7,9 +7,7 @@ Download Bags from Box: https://oregonstate.box.com/s/jw4767z4w1sntsch35r0wjvnah
 ## OSU Collections
 | Completed? | OD2 URL | Collection and Description/Notes |
 |---|---|---|
-| yes | https://staging.oregondigital.org/catalog?f%5Bmember_of_collections_ssim%5D%5B%5D=  
-OSU+Special+Collections+%26+Archives+Research+Center  
-&f%5Btype_label_sim%5D%5B%5D=Sound&locale=en| [SCARC Audio files (20)](https://oregondigital.org/sets/osu-scarc?f%5Bdesc_metadata__type_label_sim  
+| yes | https://staging.oregondigital.org/catalog?f%5Bmember_of_collections_ssim%5D%5B%5D=OSU+Special+Collections+%26+Archives+Research+Center&f%5Btype_label_sim%5D%5B%5D=Sound&locale=en |[SCARC Audio files (20)](https://oregondigital.org/sets/osu-scarc?f%5Bdesc_metadata__type_label_sim  
 %5D%5B%5D=Sound%24http%3A%2F%2F  
 purl.org%2Fdc%2Fdcmitype%2FSound&per_page=20) - sound recordings, some oral history compound items with audio, Metadata: Interviewee, Interviewer |
 | yes | https://staging.oregondigital.org/collections/ocfrp?locale=en | [Century Farm and Ranch applications (20)](https://oregondigital.org/sets/ocfrp?f%5Bdesc_metadata__type_label_sim%5D%5B%5D=Text%24http%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FText&per_page=20&q=&search_field=all_fields) - PDFs with some pages having very different dimensions ([Example](https://oregondigital.org/sets/ocfrp/oregondigital:df71cw526#page/24/mode/thumb)), Metadata: Owner, Former Owner, Award, Provenance, Legal Name, Award Date |

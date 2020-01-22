@@ -8,6 +8,7 @@
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Christa Wright, Operating Systems/Network Analyst
 * Gregorio Luis Ramirez, Analyst Programmer
+* Kevin Jones, Library Technician 
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
 * Ryan Wick, Analyst Programmer

@@ -5,7 +5,7 @@ Download Bags from Box: https://oregonstate.box.com/s/jw4767z4w1sntsch35r0wjvnah
 (can't Download all at once, Box has a 15GB download limit. can select more than 1 at a time though)
 
 ## OSU Collections
-| WC 12 Completed | OD2 URL | Collection and Description/Notes |
+| WC 12 Status | OD2 URL | Collection and Description/Notes |
 |---|---|---|
 |  | pending | [SCARC Audio files (20)](https://oregondigital.org/sets/osu-scarc?f%5Bdesc_metadata__type_label_sim%5D%5B%5D=Sound%24http%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FSound&per_page=20) - sound recordings, some oral history compound items with audio, Metadata: Interviewee, Interviewer |
 | | https://staging.oregondigital.org/collections/ocfrp?locale=en | [Century Farm and Ranch applications (20)](https://oregondigital.org/sets/ocfrp?f%5Bdesc_metadata__type_label_sim%5D%5B%5D=Text%24http%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FText&per_page=20&q=&search_field=all_fields) - PDFs with some pages having very different dimensions ([Example](https://oregondigital.org/sets/ocfrp/oregondigital:df71cw526#page/24/mode/thumb)), Metadata: Owner, Former Owner, Award, Provenance, Legal Name, Award Date |
@@ -34,7 +34,7 @@ Download Bags from Box: https://oregonstate.box.com/s/jw4767z4w1sntsch35r0wjvnah
 
 
 ## UO Collections
-| Completed? | OD2 URL | Collection and Description/Notes |
+| WC 12 status | OD2 URL | Collection and Description/Notes |
 |---|---|---|
 | | https://staging.oregondigital.org/collections/corazon-de-dixie?locale=en | [Corazón de Dixie (44)](https://oregondigital.org/sets/corazon-de-dixie?utf8=%E2%9C%93&set=corazon-de-dixie&set=corazon-de-dixie&search_field=all_fields&q=) - pdf, mp4, complex object |
 | | https://staging.oregondigital.org/collections/uo-veterans?locale=en | [UO Veterans (228)](https://oregondigital.org/sets/uo-veterans?utf8=%E2%9C%93&set=uo-veterans&set=uo-veterans&search_field=all_fields&q=) - pdf, mpeg, complex objects, oral histories, Metadata: Interviewee, Interviewer, Military Service Location, Military Highest Rank, Military Occupation, Military Branch |

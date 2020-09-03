@@ -7,7 +7,6 @@
 * Cara Key, Metadata Librarian
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Christa Wright, Operating Systems/Network Analyst
-* Gregorio Luis Ramirez, Analyst Programmer
 * Kevin Jones, Library Technician 
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
@@ -15,7 +14,6 @@
 
 ### University of Oregon
 * Al Cornish, Director of Library Technology Services
-* Corey Gillen, Analyst Programmer
 * Duncan Barth, Assistant Director, Library Systems
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
@@ -26,6 +24,7 @@
 * Sarah Seymore, Digital Collections Metadata Librarian
 
 ### Past Team Members
+* Gregorio Luis Ramirez, Analyst Programmer
 * Steve Van Tuyl, Data & Digital Repository Librarian
 * Josh Gum, Analyst Programmer
 * Dave McCallum, Interactive Technology Consultant
@@ -33,16 +32,15 @@
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
-- Lead: Gregorio Luis Ramirez
-   - Ryan Wick
+- Lead: 
    - Linda Sato
+   - Ryan Wick
 
 ### Metadata, #od2-metadata
 - Lead: Sarah Seymore
    - Cara Key
    - Julia Simic
-   - Sarah Imholt
-   - Gregorio Luis Ramirez
+   - Kevin Jones
    - Ryan Wick
 
 ### Infrastructure, #od2-infrastructure
@@ -52,11 +50,10 @@
    - Christa Wright
 
 ### Features, #od2-features
-- Lead: Brandon Straley
+- Lead: Corey Gillen
    - Chris Petersen
-   - Gregorio Luis Ramirez
    - Julia Simic
-   - Corey Gillen
+   - Brandon Straley
    - Jeremy Echols
 
 ### Project Managers and Product Owners, #od2-pmop

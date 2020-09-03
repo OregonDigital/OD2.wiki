@@ -7,6 +7,7 @@
 * Cara Key, Metadata Librarian
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Christa Wright, Operating Systems/Network Analyst
+* Corey Gillen, Analyst Programmer
 * Kevin Jones, Library Technician 
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst

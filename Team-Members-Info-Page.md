@@ -33,8 +33,7 @@
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
-- Lead: 
-   - Linda Sato
+- Lead: Linda Sato
    - Ryan Wick
 
 ### Metadata, #od2-metadata

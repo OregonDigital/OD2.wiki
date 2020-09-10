@@ -15,17 +15,17 @@
 
 ### University of Oregon
 * Al Cornish, Director of Library Technology Services
-* Duncan Barth, Assistant Director, Library Systems
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
-* Ray Henry, Library Applications Programming Supervisor
+* Ray Henry, Assistant Director, Library Technology Services
 * Sarah Seymore, Digital Collections Metadata Librarian
 
 ### Past Team Members
 * Gregorio Luis Ramirez, Analyst Programmer
+* Duncan Barth, Assistant Director, Library Systems
 * Steve Van Tuyl, Data & Digital Repository Librarian
 * Josh Gum, Analyst Programmer
 * Dave McCallum, Interactive Technology Consultant

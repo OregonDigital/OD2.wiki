@@ -25,10 +25,10 @@ If you are not sure about meeting cancellations then check-in on [Slack #oregon-
 
 ### When do Oregon Digital sub-team meetings happen?
 Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles) or reach out to team leads on Slack.
-* Greg Luis Ramirez - Migration Tooling, #od2-migration
+* Linda Sato - Migration Tooling, #od2-migration
 * Sarah Seymore - Metadata, #od2-metadata
 * Ryan Ordway - Infrastructure, #od2-infrastructure
-* Brandon Straley - Features, #od2-features
+* Corey Gillen - Features, #od2-features
 * Kate Thornhill - Project Managers and Product Owners, #od2-pmop
 
 ### Where can I find project documentation?

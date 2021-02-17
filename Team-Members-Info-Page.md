@@ -14,16 +14,17 @@
 * Ryan Wick, Analyst Programmer
 
 ### University of Oregon
-* Al Cornish, Director of Library Technology Services
+* Azle Malinao-Alvarez, Interactive Technology Consultant
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
-* Ray Henry, Assistant Director, Library Technology Services
+* Ray Henry, Director of Application Development & Integration
 * Sarah Seymore, Digital Collections Metadata Librarian
 
 ### Past Team Members
+* Al Cornish, Director of Library Technology Services
 * Gregorio Luis Ramirez, Analyst Programmer
 * Duncan Barth, Assistant Director, Library Systems
 * Steve Van Tuyl, Data & Digital Repository Librarian

@@ -15,12 +15,10 @@ Assets Migration Project. The major purpose of this project is to modernize Oreg
 Team members should have Outlook calendar invites for the following recurring meetings. Meeting reminders are automated via a Slack and [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles) integration.
 
 * Monday stand-up calls - Happen every week, [Agenda and Meeting Minutes are available here.](https://docs.google.com/document/d/1e5ZhNig25IZTg3AoB8gRRgh4i0GBpYT3OaqRaJyxVL4/edit?usp=sharing)
-* Quarterly in-person team meetings - Full day gatherings
-   - September 20th, 2018 @ OSU - [Agenda & Meeting Minutes (team access only)](https://docs.google.com/document/d/1dET8O9P0RJAwXPSu--RROOIPgmZUH4GaRvmgjj0JQjo/edit?usp=sharing)
-   - January 24th, 2019 @ UO
-   - April 18th, 2019 @ OSU
-   - July 25th, 2019 @ UO
-
+* Quarterly team meetings - 
+   - March 18th, 2021 on Zoom - [Agenda & Meeting Minutes (team access only)](https://docs.google.com/document/d/1dET8O9P0RJAwXPSu--RROOIPgmZUH4GaRvmgjj0JQjo/edit?usp=sharing)
+   - June 17th, 2021
+  
 If you are not sure about meeting cancellations then check-in on [Slack #oregon-digital](http://osulets.slack.com)
 
 ### When do Oregon Digital sub-team meetings happen?
@@ -29,7 +27,8 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 * Sarah Seymore - Metadata, #od2-metadata
 * Ryan Ordway - Infrastructure, #od2-infrastructure
 * Corey Gillen - Features, #od2-features
-* Kate Thornhill - Project Managers and Product Owners, #od2-pmop
+* Kate Thornhill - Service Managers
+* Julia Simic - Product Owners & Service Managers #od2-posm
 
 ### Where can I find project documentation?
 [All documentation is kept in the Oregon Digital Google Drive folder. This folder is only accessible to team members. If you cannot find what you are looking for then ask Kate Thornhill.](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing)

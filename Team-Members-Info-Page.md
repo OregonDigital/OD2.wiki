@@ -52,10 +52,7 @@
 
 ### Features, #od2-features
 - Lead: Corey Gillen
-   - Chris Petersen
-   - Julia Simic
    - Brandon Straley
-   - Jeremy Echols
 
 ### Project Managers and Product Owners, #od2-pmop
 - Lead: Kate Thornhill

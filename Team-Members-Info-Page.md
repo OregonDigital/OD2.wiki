@@ -20,7 +20,7 @@
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
-* Ray Henry, Director of Application Development & Integration
+* Ray Henry, Director of Applications Development & Integration
 * Sarah Seymore, Digital Collections Metadata Librarian
 
 ### Past Team Members
@@ -54,13 +54,14 @@
 - Lead: Corey Gillen
    - Brandon Straley
 
-### Project Managers and Product Owners, #od2-pmop
-- Lead: Kate Thornhill
+### Product Owners and Service Managers, #od2-posm
+- Lead: Julia Simic
    - Margaret Mellinger
-   - Franny Gaede
-   - Al Cornish
-   - Ray Henry
-   - Julia Simic 
+   - Beth Shields
+   - Corey Gillen
+   - Ryan Wick
+   - Chris Petersen
+   - Kate Thornhill
 
 ## Important Resources
 ### [OD Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)

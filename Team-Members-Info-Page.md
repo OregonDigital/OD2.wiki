@@ -8,6 +8,7 @@
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Christa Wright, Operating Systems/Network Analyst
 * Corey Gillen, Analyst Programmer
+* Katelynn Thorn, Analyst Programmer
 * Kevin Jones, Library Technician 
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
@@ -53,6 +54,7 @@
 ### Features, #od2-features
 - Lead: Corey Gillen
    - Brandon Straley
+   - Katelynn Thorn
 
 ### Product Owners and Service Managers, #od2-posm
 - Lead: Julia Simic

@@ -8,7 +8,6 @@
 * Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
 * Christa Wright, Operating Systems/Network Analyst
 * Corey Gillen, Analyst Programmer
-* Katelynn Thorn, Analyst Programmer
 * Kevin Jones, Library Technician 
 * Margaret Mellinger, Emerging Technology & Services Director
 * Ryan Ordway, Operating Systems/Network Analyst
@@ -32,6 +31,7 @@
 * Josh Gum, Analyst Programmer
 * Dave McCallum, Interactive Technology Consultant
 * Sarah Imholt, Library Technician
+* Katelynn Thorn, Analyst Programmer
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration

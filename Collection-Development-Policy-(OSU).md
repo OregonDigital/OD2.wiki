@@ -24,6 +24,7 @@ Cultural heritage works must support the teaching and research mission of the Un
 * Ephemera
 * Audio and video files, including transcripts
 * 3d scans and object files
+
 If you are unsure whether items are candidate materials for deposit, please contact scarc@oregonstate.edu
 
 ### Deposit considerations

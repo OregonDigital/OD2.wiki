@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Oregon Digital is a cultural heritage repository for digital collections supporting the teaching and research mission of the University of Oregon. The repository hosts digital materials with a variety of access levels, ranging from campus-only to open access, with the intention of preservation in perpetuity.
+Oregon Digital is a cultural heritage repository for digital collections supporting the teaching and research mission of Oregon State University. The repository hosts digital materials with a variety of access levels, ranging from campus-only to open access, with the intention of preservation in perpetuity.
 
 ## Scope
 

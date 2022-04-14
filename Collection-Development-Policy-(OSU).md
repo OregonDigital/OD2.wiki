@@ -35,11 +35,11 @@ If you are unsure whether items are candidate materials for deposit, please cont
 * Funding availability
 * Eligibility of inclusion in the Digital Public Library of America (DPLA)
 
-## Intellectual Property Rights
+### Intellectual Property Rights
 
 All materials must undergo a rights assessment before deposit. Each object in Oregon Digital is required to have a rights statement identifying how the item may be re-used. We also encourage fair uses of our materials whenever possible. For more information see: https://oregondigital.org/copyright
 
-## Prioritization
+### Prioritization
 
 Because our capacity and resources to digitize, describe, and store items are limited, we will give priority to items that support Oregon State University's strategic goals of research, scholarship and teaching.
 

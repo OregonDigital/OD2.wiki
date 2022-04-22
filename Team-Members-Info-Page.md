@@ -21,7 +21,7 @@
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
 * Ray Henry, Director of Applications Development & Integration
-* Sarah Seymore, Digital Collections Metadata Librarian
+* Sarah Beth Seymore, Digital Collections Metadata Librarian
 
 ### Past Team Members
 * Al Cornish, Director of Library Technology Services
@@ -39,7 +39,7 @@
    - Ryan Wick
 
 ### Metadata, #od2-metadata
-- Lead: Sarah Seymore
+- Lead: Sarah Beth Seymore
    - Cara Key
    - Julia Simic
    - Kevin Jones

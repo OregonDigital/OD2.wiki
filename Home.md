@@ -38,5 +38,3 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 
 ### Do we have a centralized calendar for meetings and visualizing work cycles?
 [Yes, check out the Oregon Digital Google Calendar for this information.](https://calendar.google.com/calendar/embed?src=smsiu5e9e1lbpsdt4uuc62rp3c%40group.calendar.google.com&ctz=America%2FLos_Angeles)
-
-### NOTE: DUE TO BEING ON RUBY VERSION 2.5.5 WE HAVE DISABLED CLAMAV BECAUSE IT IS NOT COMPATIBLE WITH THIS VERSION OF RUBY.

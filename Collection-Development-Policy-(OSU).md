@@ -1,52 +1,67 @@
 # Oregon State University
 
-# Oregon Digital Collection Development Policy
+# Oregon Digital Collection and Partnership Policy
 
-## Purpose
+Oregon Digital is a cultural heritage repository for digital collections that support the teaching and research mission of Oregon State University. The platform is designated to provide access to digital assets (‘cultural heritage objects’) that fall within the collection development policy of Oregon State University Libraries & Press (OSULP).
 
-Oregon Digital is a cultural heritage repository for digital collections supporting the teaching and research mission of Oregon State University. The repository hosts digital materials with a variety of access levels, ranging from campus-only to open access, with the intention of preservation in perpetuity.
+There are limitations to what should be included within Oregon Digital. Notably, Oregon Digital will not collect materials that are more appropriate for OSULP’s institutional repository,[ ScholarsArchive@OSU](https://ir.library.oregonstate.edu/), as defined by the [ScholarsArchive@OSU Collection Policy](https://wiki.library.oregonstate.edu/confluence/display/RP/ScholarsArchive@OSU+Policies#ScholarsArchive@OSUPolicies-CollectionPolicy).
 
-## Scope
+## Appropriate Content Types for Oregon Digital
 
-### Who may deposit
+OSU’s presence within Oregon Digital centers around materials collected by the OSU Libraries Special Collections and Archives Research Center (SCARC). The primary mission of SCARC is to collect and provide access to materials that document the following:
 
-Deposits may be initiated or suggested by members of the OSU community and deposit is mediated and completed by the Emerging Technologies and Services Department in the Oregon State University Libraries.
+* History of OSU, Corvallis, Oregon, and the Pacific Northwest 
+* History of Science and Technology
+* Oregon’s Multicultural Communities
+* Natural Resources in the Pacific Northwest
+* Hops and Brewing History
 
-### Candidate materials for deposit
+Forms of materials presented in Oregon Digital include:
 
-Cultural heritage works must support the teaching and research mission of the University and be the final version of a given work. These may include:
+* Photographic images
+* Publications, reports, and other printed materials relating to areas of interest listed above
+* Audio and video recordings
+* Oral histories
+* Printed ephemera
+* Maps
+* Scrapbooks
 
-* Digitized and born-digital materials
-* Photographs
-* Articles
-* Sheet music
-* Manuscripts
-* Ephemera
-* Audio and video files, including transcripts
-* 3d scans and object files
+## Oregon Digital and External Projects
 
-If you are unsure whether items are candidate materials for deposit, please contact scarc@oregonstate.edu
+To a lesser extent, OSULP’s work with Oregon Digital has also included providing access to materials that do not fall within SCARC’s collecting purview but still support the broader teaching and research mission of the university. Potential external partners interested in collaborating with OSULP on an Oregon Digital project should contact SCARC to propose their project idea: [scarc@oregonstate.edu](mailto:scarc@oregonstate.edu) 
 
-### Deposit considerations
+Once received, project proposals will be reviewed by two teams in SCARC - Collection Development and Digital Projects - in consultation with additional stakeholders as appropriate.
 
-* Inventory: What is the extent of the collection? How many items?
-* Kinds of items and their condition: What kinds of materials are these? What kind of shape are they in?
-* Copyright status: Who owns the copyright to the materials?
-* Growth: Will further materials be added to this collection?
-* Funding availability
-* Eligibility of inclusion in the Digital Public Library of America (DPLA)
+## External Partnership Considerations
 
-### Intellectual Property Rights
+External project proposals will be evaluated using a number of criteria, including:
+* Is it legal and ethical?
+   * Consideration of issues related to copyright, privacy, and cultural sensitivity.
+* Is it technologically feasible?
+   * Do we have the right equipment?
+   * What is the storage plan?
+   * Is the collection’s format viable for preservation and access needs?
+* Does this work align with the library’s mission?
+   * Does it directly support OSU research or instruction?
+   * Is there a preservation need?
+   * Does it support the people of Oregon?
+* What are the collection’s characteristics?
+   * What is its extent?
+   * What types of materials are contained in the collection? What is their condition?
+   * Is there any expectation that the collection will continue to grow?
+* What are the collection’s processing needs? 
+   * Is the collection already digitized at an appropriate standard? 
+   * Has adequate metadata already been created? 
+   * Does the partner have the subject expertise necessary to consult with OSULP in describing the collection?
+* Do we have funding, infrastructure (including digital storage space), and staffing to process?
 
-All materials must undergo a rights assessment before deposit. Each object in Oregon Digital is required to have a rights statement identifying how the item may be re-used. We also encourage fair uses of our materials whenever possible. For more information see: https://oregondigital.org/copyright
+Proposals may be rejected if the project does not align with OSULP’s mission or if staffing and resources are not available. Generally speaking, work on internal OSULP projects will be prioritized, which could impact the completion date for external projects.
 
-### Prioritization
+## Intellectual Property Rights
 
-Because our capacity and resources to digitize, describe, and store items are limited, we will give priority to items that support Oregon State University's strategic goals of research, scholarship and teaching.
+All materials must undergo a rights assessment before deposit. Each object in Oregon Digital is required to have a rights statement identifying how the item may be reused. We also encourage fair uses of our materials whenever possible. External partners will be expected to furnish documentation that helps specify appropriate rights statements for the content being deposited. For more information see: https://oregondigital.org/copyright
 
-## Access and Restrictions
-
-### Take-down policy
+## Take-down policy
 
 Oregon Digital was primarily created to support the teaching and research missions of Oregon State University and the University of Oregon. Both the OSU Libraries & Press and the UO Libraries strive to identify the copyright status of individual items and include that information in item metadata. For items where permission has not been granted for inclusion in the collections, or an argument for fair use has not been determined, attempts are made to identify and contact rights holders. Steps are also taken to identify and remediate information that could compromise the privacy and security of individuals and organizations represented in the collections.
 

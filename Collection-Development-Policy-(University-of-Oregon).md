@@ -60,7 +60,7 @@ Contact Form for:
 * Items where the copyright holder feels their rights have been violated through the provision of access
 * Items where a living individual's personal or private information is exposed (or who are acting on behalf of a minor child or an incapacitated parent, spouse, domestic partner or adult child)
 * Items containing harmful content as described in the Harmful Content Statement
-Only removal of harmful content requests may be made anonymously.
+* Only removal of harmful content requests may be made anonymously.
 
 ### Permissions
 Beyond the right to view or interact with items in Oregon Digital, re-use rights vary. Please contact

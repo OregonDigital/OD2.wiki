@@ -47,20 +47,7 @@ to items that support University of Oregon strategic goals of research, scholars
 
 ## Access and Restrictions
 ### Take-down policy
-Oregon Digital was primarily created to support the teaching and research missions of Oregon
-State University and the University of Oregon. Both the OSU Libraries & Press and the UO
-Libraries strive to identify the copyright status of individual items and include that information in
-item metadata. For items where permission has not been granted for inclusion in the collections,
-or an argument for fair use has not been determined, attempts are made to identify and contact
-rights holders. Steps are also taken to identify and remediate information that could compromise
-the privacy and security of individuals and organizations represented in the collections.
-
-Removal of items from Oregon Digital or remediation of metadata can be requested using the
-Contact Form for:
-* Items where the copyright holder feels their rights have been violated through the provision of access
-* Items where a living individual's personal or private information is exposed (or who are acting on behalf of a minor child or an incapacitated parent, spouse, domestic partner or adult child)
-* Items containing harmful content as described in the Harmful Content Statement
-* Only removal of harmful content requests may be made anonymously.
+Oregon Digital's [Take-Down Policy](https://oregondigital.org/takedown?locale=en) is publicly posted on the Oregon Digital site. 
 
 ### Permissions
 Beyond the right to view or interact with items in Oregon Digital, re-use rights vary. Please contact

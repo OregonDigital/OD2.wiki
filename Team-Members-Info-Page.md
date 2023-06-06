@@ -15,13 +15,14 @@
 
 ### University of Oregon
 * Azle Malinao-Alvarez, Interactive Technology Consultant
+* Elizabeth Peterson, Digital Scholarship Librarian
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
 * Ray Henry, Director of Applications Development & Integration
-* Sarah Beth Seymore, Digital Collections Metadata Librarian
+
 
 ### Past Team Members
 * Al Cornish, Director of Library Technology Services
@@ -32,6 +33,7 @@
 * Dave McCallum, Interactive Technology Consultant
 * Sarah Imholt, Library Technician
 * Katelynn Thorn, Analyst Programmer
+* Sarah Beth Seymore, Digital Collections Metadata Librarian
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
@@ -39,22 +41,21 @@
    - Ryan Wick
 
 ### Metadata, #od2-metadata
-- Lead: Sarah Beth Seymore
+- Lead: Kevin Jones
    - Cara Key
    - Julia Simic
-   - Kevin Jones
    - Ryan Wick
+   - Elizabeth Peterson
+   - Sarah Fisher
 
 ### Infrastructure, #od2-infrastructure
 - Lead: Ryan Ordway
-   - Duncan Barth
    - Jeremy Echols
    - Christa Wright
 
 ### Features, #od2-features
 - Lead: Corey Gillen
    - Brandon Straley
-   - Katelynn Thorn
 
 ### Product Owners and Service Managers, #od2-posm
 - Lead: Julia Simic

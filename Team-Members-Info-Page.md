@@ -35,6 +35,7 @@
 * Dave McCallum, Interactive Technology Consultant
 * Sarah Imholt, Library Technician
 * Katelynn Thorn, Analyst Programmer
+* Leslie Harka, Metadata Technician
 * Sarah Beth Seymore, Digital Collections Metadata Librarian
 * Ray Henry, Director of Applications Development & Integration
 

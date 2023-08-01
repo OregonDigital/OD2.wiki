@@ -4,14 +4,15 @@
 ### Oregon State University
 * Beth Shields, Technology Unit Manager
 * Brandon Straley, Analyst Programmer
-* Cara Key, Metadata Librarian
-* Chris Petersen, Special Collections and Archives Research Center Faculty Research Assistant
+* Cara Key, Digital Repository Librarian
+* Chris Petersen, Archivist for Oral History and Digital Projects
 * Christa Wright, Operating Systems/Network Analyst
 * Corey Gillen, Analyst Programmer
-* Kevin Jones, Library Technician 
-* Margaret Mellinger, Emerging Technology & Services Director
+* Kevin Jones, Digital Collections and Metadata Archivist
+* Margaret Mellinger, Library Information Technology Director
 * Ryan Ordway, Operating Systems/Network Analyst
 * Ryan Wick, Analyst Programmer
+* Tu Lam, Analyst Programmer
 
 ### University of Oregon
 * Azle Malinao-Alvarez, Interactive Technology Consultant
@@ -21,7 +22,8 @@
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
 * Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
-* Ray Henry, Director of Applications Development & Integration
+* Megan Walter, Analyst Programmer
+* Sarah Fisher, Metadata Technician
 
 
 ### Past Team Members
@@ -34,6 +36,7 @@
 * Sarah Imholt, Library Technician
 * Katelynn Thorn, Analyst Programmer
 * Sarah Beth Seymore, Digital Collections Metadata Librarian
+* Ray Henry, Director of Applications Development & Integration
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
@@ -56,6 +59,9 @@
 ### Features, #od2-features
 - Lead: Corey Gillen
    - Brandon Straley
+   - Tu Lam
+   - Megan Walter
+   
 
 ### Product Owners and Service Managers, #od2-posm
 - Lead: Julia Simic

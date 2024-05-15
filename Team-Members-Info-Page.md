@@ -20,7 +20,6 @@
 * Franny Gaede, Head, Digital Scholarship Services
 * Jeremy Echols, Analyst Programmer
 * Julia Simic, Assistant Head of Digital Scholarship Services, Digital Production and Preservation
-* Kate Thornhill, Digital Projects Librarian
 * Linda Sato, Analyst Programmer
 * Megan Walter, Analyst Programmer
 * Sarah Fisher, Metadata Technician
@@ -35,6 +34,7 @@
 * Dave McCallum, Interactive Technology Consultant
 * Sarah Imholt, Library Technician
 * Katelynn Thorn, Analyst Programmer
+* Kate Thornhill, Digital Projects Librarian
 * Leslie Harka, Metadata Technician
 * Sarah Beth Seymore, Digital Collections Metadata Librarian
 * Ray Henry, Director of Applications Development & Integration

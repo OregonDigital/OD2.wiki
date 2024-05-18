@@ -31,7 +31,7 @@ Check the [Google Calendar](https://calendar.google.com/calendar/embed?src=smsiu
 * Julia Simic - Product Owners & Service Managers #od2-posm
 
 ### Where can I find project documentation?
-[All documentation is kept in the Oregon Digital Google Drive folder. This folder is only accessible to team members. If you cannot find what you are looking for then ask Kate Thornhill.](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing)
+[All documentation is kept in the Oregon Digital Google Drive folder. This folder is only accessible to team members. If you cannot find what you are looking for then ask Julia Simic.](https://drive.google.com/drive/folders/1cnF2fi09GH5WIFkIcmVg_RbfHky_-MT5?usp=sharing)
 
 ### Where can I find project reports?
 [Project reports are found in Google Drive (team access only)](https://drive.google.com/drive/folders/16sZCdEbMeNvHv1nDzEu0mDpDQCoXKXVG?usp=sharing)

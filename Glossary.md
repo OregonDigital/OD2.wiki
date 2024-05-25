@@ -12,6 +12,9 @@
 <dd>A standardized and curated arrangement of words and phrases that provides a consistent way to identify and describe data. Metadata creators assign terms from vocabularies to improve information retrieval. We use many different vocabularies as appropriate, and publish several of our own through opaquenamespace.org (see below). For Oregon Digital, we group related vocabularies into Controlled Vocabularies (Creator, Scientific, etc.) which then can apply to a metadata field and allow only values from an included vocabulary. The MAP has a tab listing what we use.
 <br/><a href="https://docs.google.com/spreadsheets/d/1ien3djlZxcctuAE99XweyuNdMiN5YsrKoYBJcK3DjLQ/edit#gid=1463293167">OD2_MAP: Controlled Vocabularies</a></dd>
 
+<dt>Derivatives</dt>
+<dd>For most content file types, we create derivative files, such as thumbnails, for better presentation in viewers or search results. For more info see <a href="https://github.com/OregonDigital/OD2/wiki/Derivatives">Derivatives</a></dd>
+
 <dt>Fedora (aka fcrepo)</dt>
 <dd>An open source digital repository system that stores and manages our digital content files and metadata.
 <br/><a href="https://fedora.lyrasis.org/">https://fedora.lyrasis.org/</a></dd>
@@ -35,6 +38,13 @@
 <dt>MAP - Metadata Application Profile</dt>
 <dd>A spreadsheet detailing all metadata field specifications.
 <br/><a href="https://docs.google.com/spreadsheets/d/1ien3djlZxcctuAE99XweyuNdMiN5YsrKoYBJcK3DjLQ/edit?usp=sharing">OD2_MAP</a></dd>
+
+<dt>oEmbed</dt>
+<dd>A simple API to allow content to appear on other sites. Oregon Digital allows for creating works and providing an oEmbed link instead of a file upload, for cases where content already exists in another system and is better managed there. The main use case is providing access to video from campus systems, such as <a href="https://media.oregonstate.edu/">OSU's MediaSpace</a>. We don't have to manage the video directly, but we can still assign the metadata we want for findability.</dd>
+
+<dt>OAI-PMH - Open Archives Initiative Protocol for Metadata Harvesting</dt>
+<dd>A protocol developed for harvesting metadata descriptions of records in an archive. Oregon Digital is set up as a Repository that can be harvested periodically.
+<br/>Oregon Digital OAI Endpoint: <a href="https://oregondigital.org/catalog/oai?verb=Identify">https://oregondigital.org/catalog/oai?verb=Identify</a></dd>
 
 <dt>Opaque Namespace</dt>
 <dd>A linked data service we manage for publishing our own vocabularies, authority data and predicates.

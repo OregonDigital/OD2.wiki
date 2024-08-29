@@ -10,6 +10,7 @@
 * Corey Gillen, Analyst Programmer
 * Kevin Jones, Digital Collections and Metadata Archivist
 * Margaret Mellinger, Library Information Technology Director
+* Morgan McKeehan, Digital Repository Metadata Specialist
 * Ryan Ordway, Operating Systems/Network Analyst
 * Ryan Wick, Analyst Programmer
 * Tu Lam, Analyst Programmer
@@ -51,6 +52,7 @@
    - Ryan Wick
    - Elizabeth Peterson
    - Sarah Fisher
+   - Morgan McKeehan
 
 ### Infrastructure, #od2-infrastructure
 - Lead: Ryan Ordway

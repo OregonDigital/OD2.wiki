@@ -10,7 +10,7 @@ access levels, ranging from campus-only to open access, with the intention of pr
 ## Scope
 ### Who may deposit
 Deposits may be initiated or suggested by members of the UO community and deposit is mediated and
-completed by the Digital Scholarship Services Department in the University of Oregon Libraries.
+completed by the Digital Library Services Department in the University of Oregon Libraries.
 
 ### Candidate materials for deposit
 Cultural heritage works must support the teaching and research mission of the University and be the

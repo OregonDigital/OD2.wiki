@@ -24,6 +24,7 @@
 * Linda Sato, Analyst Programmer
 * Megan Walter, Analyst Programmer
 * Sarah Fisher, Metadata Technician
+* Benjamin Riesenberg, Digital Collections Metadata Librarian
 
 
 ### Past Team Members
@@ -53,6 +54,7 @@
    - Elizabeth Peterson
    - Sarah Fisher
    - Morgan McKeehan
+   - Benjamin Riesenberg
 
 ### Infrastructure, #od2-infrastructure
 - Lead: Ryan Ordway

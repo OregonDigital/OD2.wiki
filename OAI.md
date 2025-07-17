@@ -17,7 +17,7 @@ Works in Oregon Digital can be in many different collections, but to enable OAI 
 
 Configuration for the OAI interface can be found https://github.com/OregonDigital/OD2/blob/master/app/controllers/concerns/oregon_digital/blacklight_config_behavior.rb#L352
 
-The Ruby-OAI gem is used: https://github.com/code4lib/ruby-oai
+The [blacklight_oai_provider](https://github.com/projectblacklight/blacklight_oai_provider) gem is used, built on the [ruby-oai](https://github.com/code4lib/ruby-oai) gem.
 
 ## Metadata Mapping to OAI
 

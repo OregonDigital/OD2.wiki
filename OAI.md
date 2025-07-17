@@ -11,7 +11,7 @@ Endpoint URL: https://oregondigital.org/catalog/oai
 
 ## OAI Sets
 
-Works in Oregon Digital can be in many different collections, but to enable OAI sets (and have works in only 1 collection), we created a Collection Type ('OAI Set') specifically for OAI-specific collections, so membership in one won't affect any other collection membership. Collection IDs should be specified on creation, suffixed with `_oai`. The collection titles should be suffixed with ` [OAI]`. These are private in the main public interface.
+Works in Oregon Digital can be in many different collections, but to enable OAI sets (and have works in only 1 collection), we created a Collection Type ('OAI Set') specifically for OAI collections, so membership in one won't affect any other collection membership. Collection IDs should be specified on creation, suffixed with `_oai`. The collection titles should be suffixed with ` [OAI]`. These are private in the main public interface.
 
 ## Configuration
 

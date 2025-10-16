@@ -1,16 +1,9 @@
 ```
 app
   assets
-    javascripts
-      application #require bulkrax/application
-      bulkrax
-        filter_bulkrax.js
     stylesheets
-      application #require bulkrax/application
       bulkrax_overrides.scss
   controllers
-    bulkrax
-      importers_controller
     concerns
       oregon_digital
         importer_controller_behavior
@@ -20,13 +13,17 @@ app
   helpers
     oregon_digital
       importer_helper
+    bulkrax_helper #copied from Bulkrax::ApplicationHelper
   jobs
     bulkrax
+      export_work_job
       exporter_job
-      import_work_job
     oregon_digital
-      export_batch_job
+      export_batch_job #based on Bulkrax::ExportWorkJob
       exporter_write_job
+  matchers
+    bulkrax
+      csv_matcher
   models
     bulkrax
       concerns
@@ -36,17 +33,19 @@ app
         has_local_processing
   parsers
     bulkrax
-      bagit_complex_parser
+      bagit_complex_parser #someday come back to this
       parser_export_record_set
+        local_collection
+    oregon_digital
+      parser_export_record_set_behavior
   views
-    exporters
-      _form #needed for local_coll
-      index #for sorting
-      show #needed for local_coll
-    importers
-      _csv_fields #needed for visibility options
-      index #for sorting
-      show #needed for verify buttons
+    bulkrax
+      exporters
+        _form #needed for local_coll
+        show #needed for local_coll
+      importers
+        _csv_fields #needed for visibility options
+        show #needed for verify buttons
   spec
     controllers
       bulkrax
@@ -70,19 +69,22 @@ bin
   importer
 config
   bulkrax_api
-  routes #overridden!
+  routes #overridden
   initializers
     bulkrax
-      #classes overridden:
+      #classes modified:
       ApplicationMatcher
       CsvEntry
+      ParserExportRecordSet::Base
       CsvParser
       Exporter
-      Importer
       ImportersController
+      ExportersController
+      ObjectFactory
+      CreateRelationshipsJob
       ApplicationParser
   environments
-    production.rb
-    development.rb
-    test.rb
+    production
+    development
+    test
 ```

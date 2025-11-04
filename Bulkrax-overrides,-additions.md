@@ -81,6 +81,7 @@ config
       ImportersController
       ExportersController
       ObjectFactory
+      ScheduleRelationshipsJob
       CreateRelationshipsJob
       ApplicationParser
   environments

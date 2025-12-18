@@ -36,6 +36,7 @@ app
       bagit_complex_parser #someday come back to this
       parser_export_record_set
         local_collection
+        importer_with_file_set
     oregon_digital
       parser_export_record_set_behavior
   views
@@ -59,6 +60,8 @@ app
       bulkrax
         csv_parser_spec
         parser_export_record_set_spec
+        parser_export_record_set
+          importer_with_file_set_spec
     views
       bulkrax
         exporters
@@ -75,12 +78,15 @@ config
       #classes modified:
       ApplicationMatcher
       CsvEntry
+      CsvFileSetEntry
+      CsvCollectionEntry
       ParserExportRecordSet::Base
       CsvParser
       Exporter
       ImportersController
       ExportersController
       ObjectFactory
+      ObjectFactoryInterface
       ScheduleRelationshipsJob
       CreateRelationshipsJob
       ApplicationParser

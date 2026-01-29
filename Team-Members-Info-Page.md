@@ -6,7 +6,6 @@
 * Brandon Straley, Analyst Programmer
 * Cara Key, Digital Repository Librarian
 * Chris Petersen, Archivist for Oral History and Digital Projects
-* Christa Wright, Operating Systems/Network Analyst
 * Corey Gillen, Analyst Programmer
 * Kevin Jones, Digital Collections and Metadata Archivist
 * Margaret Mellinger, Library Information Technology Director
@@ -40,6 +39,7 @@
 * Leslie Harka, Metadata Technician
 * Sarah Beth Seymore, Digital Collections Metadata Librarian
 * Ray Henry, Director of Applications Development & Integration
+* Christa Wright, Operating Systems/Network Analyst
 
 ## Oregon Digital Development and Migration Teams
 ### Migration Tooling, #od2-migration
@@ -59,7 +59,6 @@
 ### Infrastructure, #od2-infrastructure
 - Lead: Ryan Ordway
    - Jeremy Echols
-   - Christa Wright
 
 ### Features, #od2-features
 - Lead: Corey Gillen
@@ -75,7 +74,7 @@
    - Corey Gillen
    - Ryan Wick
    - Chris Petersen
-   - Kate Thornhill
+   - Elizabeth Peterson
 
 ## Important Resources
 ### [OD Team Contact list](https://docs.google.com/spreadsheets/d/1fKX_g3eApyMZvoFVPHxIXkY-nKYFTUhREfmhyj6A2Es/edit?usp=sharing) - (team access only)
